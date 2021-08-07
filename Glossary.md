@@ -1,7 +1,11 @@
-# Player - You.  E4 is a single player game
-# Side - The player controls a single side.  At the start of a new game you will be asked to select a **Race**, **Culture **and Colour for your side.  AI aliens control other sides that populate the galaxy.  Alien sides have randomly selected races and cultures and colours of varying hues.  You can review your side from Side window by clicking the ? icon at the top of the screen.
-# Race - The galaxy of E4 can be populated by many races.  Each race has it's own traits that effect how the their sides behave and policies that each **side** starts with.  The names of individuals, and ships built by a race are determined by their race.
-# Culture - Each **side** in the galaxy follows the naming and behavior of one of several cultures.  The culture of a side effects how cities are named, the titles of it's officals (including that of the player) and terminology used.
+Player
+: You.  E4 is a single player game
+Side
+: The player controls a single side.  At the start of a new game you will be asked to select a **Race**, **Culture **and Colour for your side.  AI aliens control other sides that populate the galaxy.  Alien sides have randomly selected races and cultures and colours of varying hues.  You can review your side from Side window by clicking the ? icon at the top of the screen.
+Race
+: The galaxy of E4 can be populated by many races.  Each race has it's own traits that effect how the their sides behave and policies that each **side** starts with.  The names of individuals, and ships built by a race are determined by their race.
+Culture
+: Each **side** in the galaxy follows the naming and behavior of one of several cultures.  The culture of a side effects how cities are named, the titles of it's officals (including that of the player) and terminology used.
 # Resources - Resource are the medium of the sides economies.  Resource types in E4 are **Ores**,  **Organics**, **Energy**, **Data** and **Credits** are all resources that can be collected by the colonies of a side and spent on expanding or improving their side.  Each resource has it's own Icon and colour, so as to easily recognize them.
 # VIPs - Also known as agents, these are individuals living under the rule of one of the sides.  VIPs have remarkable skills that can be very beneficial to a **side**, allowing them to sell their services in exchange for **credits**.  Each side's **culture** determines the term that side uses to refer to VIPs.
 # Policies - Polices can be adopted by a **side** to modify it's economy.  New policies can be researched from the Science window and adopted from the Side window.
