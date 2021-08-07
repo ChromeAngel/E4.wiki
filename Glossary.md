@@ -20,7 +20,9 @@ Policies
 
 Colony
 : Colonies are populations of sides living on **Planets**.  Populations living in a colony can be assigned to collect resources using the Govern capability.  The capital **city** of a colony can be used to build more cities, if you have enough resources (this does not increase the population, just unlocks new **capabilities**).  Each population in a colony consumes **Organics** each turn.  Each turn a colony is fed their is a small chance that the population will grow.  Total population of a planet is limited by the amount of organics the planet supports.
-# Capabilities - Any capabilities you can access on things in the star map (**ships**, **stars** and **planets**) appear in the bottom-right of the screen.
+
+Capabilities
+: Any capabilities you can access on things in the star map (**ships**, **stars** and **planets**) appear in the bottom-right of the screen.
 
 Planets
 : Planets orbit **stars** and fall under several classifications that reflect the types of **resources** that are available there.  Initially your homeworld will be the only planet known to your **side**.  The locations of all the planets in a star system can be inferred when a ship enters orbit of any planet in the system.  Inferring the location of a planet doesn't tell you much about it, but does enable you to set course there.  Entering the orbit of a planet also infers the location of a planet in a neighboring star system.  Planets that are within sensor range of ship or colony will be classified and named.
