@@ -26,3 +26,6 @@ Capabilities
 
 Planets
 : Planets orbit **stars** and fall under several classifications that reflect the types of **resources** that are available there.  Initially your homeworld will be the only planet known to your **side**.  The locations of all the planets in a star system can be inferred when a ship enters orbit of any planet in the system.  Inferring the location of a planet doesn't tell you much about it, but does enable you to set course there.  Entering the orbit of a planet also infers the location of a planet in a neighboring star system.  Planets that are within sensor range of ship or colony will be classified and named.
+
+Stars
+: E4 presents an interesting selection of the hundred million plus stars in the galaxy on the star map from the start of a new game.  Stars belong to various classifications that determine it's appearance.   Each star has three or more **Planets** in orbit.   Star systems with more planets tend to be more valuable than systems with fewer planets.
